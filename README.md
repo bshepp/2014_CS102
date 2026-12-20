@@ -159,7 +159,7 @@ Now we have about 650 lines of library and server that actually work — in any 
 
 ## License
 
-MIT - see LICENSE
+Apache-2.0 - see LICENSE. Copyright 2014-2025 Brian Sheppard.
 
 ---
 

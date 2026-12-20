@@ -1,7 +1,7 @@
 //Brian Sheppard
 //10/02/2014
 //Project 4. PP 4.1a
-//Released under the MIT License; see LICENSE for details.
+//Released under the Apache License 2.0; see LICENSE for details.
 import java.text.DecimalFormat;
 
 
